@@ -1,0 +1,148 @@
+@media (max-width: 480px) {
+    .encabezado {
+        padding: 14px 0;
+        /* border-bottom: 1px solid #f0f0f0; */
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.05);
+    }
+
+    .contenedor_header {
+        padding: 0 24px 0 14px;
+        /* border: 2px solid red; */
+    }
+
+    .logo img {
+        width: 175px;
+        height: auto;
+        /* border: 2px solid blue; */
+
+    }
+
+    .acciones_header {
+        gap: 35px;
+        margin-right: 35px;
+        /* border: 2px solid green; */
+    }
+
+    .btn_tema {
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+        color: var(--oscuro);
+    }
+
+    .btn_cotizar {
+        display: none;
+    }
+
+    .btn_menu {
+        display: inline-flex;
+    }
+
+    .menu_navegacion {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--azul);
+        z-index: 1000;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+        padding: 75px 28px 30px;
+    }
+
+    .menu_navegacion.abierto {
+        display: flex;
+    }
+
+    .btn_cerrar_menu {
+        display: inline-flex;
+        position: absolute;
+        top: 22px;
+        right: 22px;
+        background: none;
+        border: none;
+        color: var(--blanco);
+        font-size: 26px;
+        cursor: pointer;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .menu_navegacion a {
+        display: block;
+        width: 100%;
+        color: var(--blanco);
+        font-size: 16px;
+        padding: 15px 0;
+    }
+
+    .menu_navegacion a:hover {
+        color: var(--blanco);
+        opacity: 0.85;
+    }
+
+    .menu_navegacion a.menu_desplegable {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu_navegacion a.menu_desplegable i {
+        font-size: 12px;
+        color: var(--blanco);
+    }
+
+    .seccion_faq {
+        padding: 40px 18px 60px;
+    }
+
+    .encabezado_faq {
+        margin-bottom: 35px;
+    }
+
+    .encabezado_faq h1 {
+        font-size: 32px;
+        margin-bottom: 8px;
+    }
+
+    .subtitulo_faq {
+        font-size: 14px;
+    }
+
+    .contenedor_acordeon {
+        gap: 16px;
+    }
+
+    .acordeon_titulo {
+        padding: 18px 16px;
+        gap: 14px;
+    }
+
+    .acordeon_pregunta {
+        gap: 12px;
+    }
+
+    .icono_pregunta {
+        font-size: 19px;
+        flex-shrink: 0;
+    }
+
+    .acordeon_titulo h3 {
+        font-size: 15px;
+        line-height: 1.45;
+    }
+
+    .icono {
+        font-size: 15px;
+        flex-shrink: 0;
+    }
+
+    .acordeon_contenido {
+        padding: 0 16px 18px 16px;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+}

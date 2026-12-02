@@ -1,0 +1,250 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --tipografia_principal: "Poppins", sans-serif;
+    --azul: #025add;
+    --azul_hover: #0247b3;
+    --naranja: #b85d19;
+    --oscuro: #222222;
+    --gris: #555555;
+    --gris_claro: #f8f8f8;
+    --fondo_boton_tema: #f2f2f2;
+    --borde: #e5e5e5;
+    --blanco: #ffffff;
+    --grueso: 900;
+    --regular: 600;
+    --delgado: 200;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--tipografia_principal);
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--gris);
+    background-color: var(--blanco);
+}
+
+.ancho {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.margen {
+    padding: 15px;
+}
+
+.centrar {
+    text-align: center;
+}
+
+/* ENCABEZADO / BARRA DE NAVEGACION */
+
+.encabezado {
+    background-color: var(--blanco);
+    padding: 24px 0;
+}
+
+.contenedor_header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.logo {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 50px;
+    width: auto;
+    display: block;
+}
+
+.menu_navegacion {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.menu_navegacion a {
+    text-decoration: none;
+    color: var(--oscuro);
+    font-size: 15px;
+    font-weight: var(--regular);
+    transition: color 0.25s ease;
+}
+
+.menu_navegacion a:hover {
+    color: var(--azul);
+}
+
+.menu_desplegable {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    /* border: 2px red solid; */
+}
+
+.menu_desplegable i {
+    font-size: 10px;
+}
+
+.acciones_header {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.btn_cotizar {
+    display: inline-block;
+    background-color: var(--azul);
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: var(--regular);
+    padding: 11px 28px;
+    border-radius: 50px;
+    transition: background-color 0.25s ease;
+}
+
+.btn_cotizar:hover {
+    background-color: var(--azul_hover);
+}
+
+.btn_tema {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: none;
+    background-color: var(--fondo_boton_tema);
+    color: var(--oscuro);
+    font-size: 17px;
+    cursor: pointer;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.25s ease;
+}
+
+.btn_tema:hover {
+    background-color: #e4e4e4;
+}
+
+.btn_menu {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--azul);
+    font-size: 24px;
+    cursor: pointer;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn_cerrar_menu {
+    display: none;
+}
+
+/* SECCION FAQ */
+
+.seccion_faq {
+    padding: 65px 15px 80px;
+}
+
+.encabezado_faq {
+    margin-bottom: 50px;
+}
+
+.encabezado_faq h1 {
+    font-size: 36px;
+    font-weight: var(--regular);
+    color: var(--azul);
+    line-height: 1.2;
+    margin-bottom: 10px;
+}
+
+.subtitulo_faq {
+    font-size: 15px;
+    font-weight: var(--delgado);
+    color: var(--naranja);
+}
+
+/* ACORDEON */
+
+.contenedor_acordeon {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.acordeon_item {
+    background-color: var(--gris_claro);
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.acordeon_titulo {
+    color: var(--azul);
+    background-color: var(--gris_claro);
+    padding: 22px 24px;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.25s ease;
+}
+
+.acordeon_titulo:hover {
+    background-color: #f1f4fa;
+}
+
+.acordeon_pregunta {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.icono_pregunta {
+    color: var(--azul);
+    font-size: 19px;
+}
+
+.acordeon_titulo h3 {
+    font-size: 16px;
+    font-weight: var(--regular);
+    color: var(--azul);
+    line-height: 1.4;
+}
+
+.icono {
+    color: var(--azul);
+    font-size: 16px;
+    transition: all 0.5s;
+}
+
+.rotarflecha {
+    transform: rotate(180deg);
+}
+
+.acordeon_contenido {
+    display: none;
+    padding: 0 24px 22px 55px;
+    background-color: var(--gris_claro);
+    color: var(--gris);
+    font-size: 15px;
+    line-height: 1.7;
+}
